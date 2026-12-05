@@ -1,0 +1,9 @@
+{
+  "appId": "io.github.swowanders.swowgame",
+  "appName": "Steve's Ottawa",
+  "webDir": "www",
+  "backgroundColor": "#EEE7D8",
+  "android": {
+    "allowMixedContent": false
+  }
+}
